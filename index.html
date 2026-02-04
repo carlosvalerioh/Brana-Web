@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Nexa · Plataforma de pagos moderna</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="bg-orb orb-1"></div>
+    <div class="bg-orb orb-2"></div>
+    <div class="bg-orb orb-3"></div>
+
+    <header class="nav">
+      <div class="nav__brand">
+        <img src="logo.png" alt="Nexa" />
+      </div>
+      <nav class="nav__links">
+        <a href="#product">Producto</a>
+        <a href="#solutions">Empresas</a>
+        <a href="#developers">Gobiernos</a>
+        <a href="#pricing">Recursos</a>
+      </nav>
+      <div class="nav__actions">
+        <button class="btn solid">Empezar ahora</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero__bg" aria-hidden="true"></div>
+        <div class="hero__content">
+          <p class="eyebrow">Impulsado por IA para automatizar tu operación</p>
+          <h1>
+            En Brana, ayudamos a crear tecnología que impulsa a empresas y gobiernos.
+          </h1>
+          <p class="lead">
+            Ayudamos a los clientes a modernizar la infraestructura con IA y crear nuevas oportunidades de negocio
+          </p>
+          <div class="hero__actions">
+            <button class="btn solid">Empezar ahora</button>
+            <button class="btn outline">Ver casos</button>
+          </div>
+        </div>
+        <!-- Visual removido para dejar el bloque de texto a todo el ancho -->
+      </section>
+
+      <section class="cta cta--quote">
+        <p class="cta__quote">
+          “Brana está reinventando el concepto de consultora en México: en 2026 acelera a sus clientes fusionando inteligencia artificial de vanguardia con el talento más brillante del mercado..."
+        </p>
+        <div class="cta__actions-inline">
+          <img src="forbes1.png" alt="Forbes" />
+          <a class="btn outline" href="https://forbes.com.mx/conoce-a-la-startup-de-ia-que-automatiza-y-optimiza-procesos-en-empresas-gobiernos-medios-y-bancos/" target="_blank" rel="noopener noreferrer">Leer más</a>
+        </div>
+      </section>
+
+      <section id="product" class="section">
+        <div class="section__header">
+          <p class="eyebrow">Producto</p>
+          <h2>
+            Acelera tu transformación con agentes de IA confiables que aprenden el contexto de tu empresa<br />
+            y mejoran resultados.
+          </h2>
+          <p>
+            Soluciones agenticas para empresas y gobiernos
+          </p>
+        </div>
+        <div class="grid">
+          <article class="card">
+            <h3>Cómo lo hacemos</h3>
+            <p>Un equipo de ingenieros de IA trabaja de forma directa contigo para construir, validar, integrar y escalar agentes avanzados y confiables que automatizan tareas con las herramientas que ya usas</p>
+          </article>
+          <article class="card">
+            <h3>Lo que hacemos</h3>
+            <p>Con Brana, puedes delegar la complejidad técnica de punta a punta —arquitectura, desarrollo, integraciones, datos, IA, despliegue y soporte— mientras tu equipo se enfoca en lo que realmente mueve el negocio: clientes, operación, ventas y crecimiento.</p>
+          </article>
+          <article class="card">
+            <h3>Los resultados</h3>
+            <p>Convierte la complejidad operativa en procesos estandarizados, automatizados y escalables, respaldados por tecnología que te devuelve control, trazabilidad y capacidad de ejecución para impulsar el crecimiento del negocio.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="solutions" class="section alt">
+        <div class="section__media">
+          <img src="solutions.png" alt="Datos en tiempo real" />
+        </div>
+        <div class="section__content">
+          <p class="eyebrow">Empresas</p>
+          <h2>El futuro de tu industria empieza aquí.</h2>
+          <p>
+            Convierte tus datos y el conocimiento operativo de tu organización en soluciones agenticas que ejecutan tareas de forma autónoma y mejoran continuamente a partir de la interacción y retroalimentación humana, elevando de manera sostenida la eficiencia y la calidad de los resultados.
+          </p>
+          <ul class="checklist">
+            <li>Automatización de flujos de trabajo</li>
+            <li>Desarrollo de nuevos productos digitales impulsados por IA</li>
+            <li>Consultoría y estrategía tecnológica</li>
+          </ul>
+          <button class="btn outline">Empezar ahora</button>
+        </div>
+      </section>
+
+      <section id="developers" class="section">
+        <div class="section__header">
+          <p class="eyebrow">Gobiernos</p>
+          <h2>Transformación digital e inteligencia para gobiernos.</h2>
+          <p>
+            Nuestras soluciones funcionan para conectar el personal, los datos y los recursos del Gobierno al permitir que la información crítica llegue a los tomadores de decisiones adecuados<br />
+            en el momento adecuado.
+          </p>
+        </div>
+        <div class="grid">
+          <article class="card code">
+            <h3>Eficiencia en la operación gubernamental impulsada por IA</h3>
+            <img src="veloz.png" alt="Integración express" />
+          </article>
+          <article class="card">
+            <h3>Superioridad en territorio impulsada por IA</h3>
+            <img src="futuro.png" alt="Documentación guiada" />
+          </article>
+        </div>
+      </section>
+
+      <section class="network">
+        <div class="network__stats">
+          <div>
+            <h3>60%</h3>
+            <p>Aumento de la productividad<br />de los empleados</p>
+          </div>
+          <div>
+            <h3>90%</h3>
+            <p>Mejora en la precisión</p>
+          </div>
+          <div>
+            <h3>70%</h3>
+            <p>Ahorro de costes</p>
+          </div>
+        </div>
+        <div class="network__viz">
+          <canvas id="nodeNetwork" width="1200" height="520" aria-label="Red interactiva"></canvas>
+          <div class="network__overlay">
+            <button class="icon-btn" aria-label="Pausar animación">Ⅱ</button>
+            <button class="icon-btn" aria-label="Reiniciar animación">⟳</button>
+          </div>
+        </div>
+      </section>
+
+      <section id="pricing" class="cta">
+        <div>
+          <h2>Bienvenido al futuro.</h2>
+          <p>El futuro de tu industria empieza aquí.</p>
+        </div>
+        <div class="cta__actions">
+          <button class="btn solid">Empezar ahora</button>
+          <button class="btn ghost">Ver casos</button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div>
+        <img src="logo.png" alt="Nexa" />
+        <p>Impulsado por IA para automatizar tu operación.</p>
+      </div>
+      <div class="footer__links">
+        <a href="#product">Producto</a>
+        <a href="#solutions">Empresas</a>
+        <a href="#developers">Gobiernos</a>
+        <a href="#pricing">Recursos</a>
+      </div>
+      <div class="footer__social">
+        <a href="https://www.linkedin.com/company/branamx/" target="_blank" rel="noopener noreferrer">
+          <img src="linkedin.png" alt="LinkedIn" />
+        </a>
+      </div>
+    </footer>
+
+    <script>
+      const canvas = document.getElementById("nodeNetwork");
+      const ctx = canvas.getContext("2d");
+      const state = {
+        nodes: [],
+        pointer: { x: -9999, y: -9999, active: false },
+        paused: false,
+        time: 0,
+      };
+
+      const config = {
+        nodeCount: 198,
+        baseRadius: 2.2,
+        spread: 275,
+        repel: 130,
+        drift: 16,
+        color: { line: "rgba(124, 94, 255, 0.28)", node: "rgba(168, 142, 255, 0.95)" },
+      };
+
+      function resizeCanvas() {
+        const container = canvas.parentElement;
+        const ratio = window.devicePixelRatio || 1;
+        canvas.width = container.clientWidth * ratio;
+        canvas.height = container.clientHeight * ratio;
+        ctx.setTransform(ratio, 0, 0, ratio, 0, 0);
+        initNetwork();
+      }
+
+      function initNetwork() {
+        const w = canvas.clientWidth;
+        const h = canvas.clientHeight;
+        const origin = { x: w / 2, y: h };
+        state.nodes = Array.from({ length: config.nodeCount }, (_, i) => {
+          const angle = Math.random() * Math.PI;
+          const radius = Math.random() * config.spread + 70;
+          const seed = Math.random() * 1000 + i * 0.37;
+          return {
+            ox: origin.x + Math.cos(angle) * radius,
+            oy: origin.y - Math.sin(angle) * radius,
+            x: origin.x + Math.cos(angle) * radius,
+            y: origin.y - Math.sin(angle) * radius,
+            r: config.baseRadius + Math.random() * 1.6,
+            seed,
+            sway: 0.6 + Math.random() * 0.9,
+          };
+        });
+      }
+
+      function organicOffset(seed, t, amp) {
+        const a = Math.sin(t * 0.0009 + seed) * amp;
+        const b = Math.cos(t * 0.0013 + seed * 0.7) * amp * 0.8;
+        return { x: a, y: b };
+      }
+
+      function draw(timestamp) {
+        if (!state.paused) state.time = timestamp;
+        const w = canvas.clientWidth;
+        const h = canvas.clientHeight;
+        ctx.clearRect(0, 0, w, h);
+
+        ctx.save();
+        ctx.shadowColor = "rgba(116, 88, 255, 0.45)";
+        ctx.shadowBlur = 8;
+        ctx.lineWidth = 1;
+        ctx.strokeStyle = config.color.line;
+        ctx.beginPath();
+        state.nodes.forEach((node) => {
+          const offset = organicOffset(node.seed, state.time, config.drift * node.sway);
+          const baseX = node.ox + offset.x;
+          const baseY = node.oy + offset.y;
+          ctx.moveTo(w / 2, h);
+          ctx.lineTo(baseX, baseY);
+        });
+        ctx.stroke();
+        ctx.restore();
+
+        state.nodes.forEach((node) => {
+          const offset = organicOffset(node.seed, state.time, config.drift * node.sway);
+          let targetX = node.ox + offset.x;
+          let targetY = node.oy + offset.y;
+          let dx = targetX - state.pointer.x;
+          let dy = targetY - state.pointer.y;
+          const dist = Math.hypot(dx, dy);
+          if (state.pointer.active && dist < config.repel) {
+            const force = (config.repel - dist) / config.repel;
+            targetX += (dx / (dist || 1)) * force * 10;
+            targetY += (dy / (dist || 1)) * force * 10;
+          }
+          node.x += (targetX - node.x) * 0.08;
+          node.y += (targetY - node.y) * 0.08;
+
+          ctx.fillStyle = config.color.node;
+          ctx.beginPath();
+          ctx.arc(node.x, node.y, node.r, 0, Math.PI * 2);
+          ctx.fill();
+        });
+
+        requestAnimationFrame(draw);
+      }
+
+      function setPointer(event) {
+        const rect = canvas.getBoundingClientRect();
+        state.pointer.x = event.clientX - rect.left;
+        state.pointer.y = event.clientY - rect.top;
+        state.pointer.active = true;
+      }
+
+      canvas.addEventListener("pointermove", setPointer);
+      canvas.addEventListener("pointerdown", setPointer);
+      canvas.addEventListener("pointerleave", () => {
+        state.pointer.active = false;
+      });
+
+      document.querySelectorAll(".icon-btn").forEach((btn, index) => {
+        btn.addEventListener("click", () => {
+          if (index === 0) {
+            state.paused = !state.paused;
+          } else {
+            initNetwork();
+          }
+        });
+      });
+
+      window.addEventListener("resize", resizeCanvas);
+      resizeCanvas();
+      requestAnimationFrame(draw);
+    </script>
+  </body>
+</html>
