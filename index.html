@@ -3,8 +3,8 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Brana · El futuro de tu industria empieza aquí</title>
-    <meta name="description" content="Brana, el futuro de tu industria empieza aquí." />
+    <title id="page-title">Brana · El futuro de tu industria empieza aquí</title>
+    <meta id="page-description" name="description" content="Brana, el futuro de tu industria empieza aquí." />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
@@ -17,13 +17,17 @@
         <img src="logo.png" alt="Nexa" />
       </div>
       <nav class="nav__links">
-        <a href="#product">Producto</a>
-        <a href="#solutions">Empresas</a>
-        <a href="#developers">Gobiernos</a>
-        <a href="#pricing">Recursos</a>
+        <a id="nav-product" href="#product">Producto</a>
+        <a id="nav-companies" href="#solutions">Empresas</a>
+        <a id="nav-governments" href="#developers">Gobiernos</a>
+        <a id="nav-resources" href="#pricing">Recursos</a>
       </nav>
       <div class="nav__actions">
-        <button class="btn solid">Empezar ahora</button>
+        <div class="lang-switch" role="group" aria-label="Seleccionar idioma">
+          <button class="lang-switch__btn is-active" id="lang-es" data-lang-btn="es" type="button">🇲🇽 ES</button>
+          <button class="lang-switch__btn" id="lang-en" data-lang-btn="en" type="button">🇺🇸 EN</button>
+        </div>
+        <button id="nav-cta" class="btn solid">Empezar ahora</button>
       </div>
     </header>
 
@@ -31,54 +35,54 @@
       <section class="hero">
         <div class="hero__bg" aria-hidden="true"></div>
         <div class="hero__content">
-          <p class="eyebrow">Impulsado por IA para automatizar tu operación</p>
-          <h1>
+          <p id="hero-eyebrow" class="eyebrow">Impulsado por IA para automatizar tu operación</p>
+          <h1 id="hero-title">
             En Brana, ayudamos a crear tecnología que impulsa a empresas y gobiernos.
           </h1>
-          <p class="lead">
+          <p id="hero-lead" class="lead">
             Ayudamos a los clientes a modernizar la infraestructura con IA y crear nuevas oportunidades de negocio
           </p>
           <div class="hero__actions">
-            <button class="btn solid">Empezar ahora</button>
-            <button class="btn outline">Ver casos</button>
+            <button id="hero-cta-primary" class="btn solid">Empezar ahora</button>
+            <button id="hero-cta-secondary" class="btn outline">Ver casos</button>
           </div>
         </div>
         <!-- Visual removido para dejar el bloque de texto a todo el ancho -->
       </section>
 
       <section class="cta cta--quote">
-        <p class="cta__quote">
+        <p id="quote-text" class="cta__quote">
           “Brana está reinventando el concepto de consultora en México: en 2026 acelera a sus clientes fusionando inteligencia artificial de vanguardia con el talento más brillante del mercado..."
         </p>
         <div class="cta__actions-inline">
           <img src="forbes1.png" alt="Forbes" />
-          <a class="btn outline" href="https://forbes.com.mx/conoce-a-la-startup-de-ia-que-automatiza-y-optimiza-procesos-en-empresas-gobiernos-medios-y-bancos/" target="_blank" rel="noopener noreferrer">Leer más</a>
+          <a id="quote-link" class="btn outline" href="https://forbes.com.mx/conoce-a-la-startup-de-ia-que-automatiza-y-optimiza-procesos-en-empresas-gobiernos-medios-y-bancos/" target="_blank" rel="noopener noreferrer">Leer más</a>
         </div>
       </section>
 
       <section id="product" class="section">
         <div class="section__header">
-          <p class="eyebrow">Producto</p>
-          <h2>
+          <p id="product-eyebrow" class="eyebrow">Producto</p>
+          <h2 id="product-title">
             Acelera tu transformación con agentes de IA confiables que aprenden el contexto de tu empresa<br />
             y mejoran resultados.
           </h2>
-          <p>
+          <p id="product-lead">
             Soluciones agenticas para empresas y gobiernos
           </p>
         </div>
         <div class="grid">
           <article class="card">
-            <h3>Cómo lo hacemos</h3>
-            <p>Un equipo de ingenieros de IA trabaja de forma directa contigo para construir, validar, integrar y escalar agentes avanzados y confiables que automatizan tareas con las herramientas que ya usas</p>
+            <h3 id="product-card-1-title">Cómo lo hacemos</h3>
+            <p id="product-card-1-text">Un equipo de ingenieros de IA trabaja de forma directa contigo para construir, validar, integrar y escalar agentes avanzados y confiables que automatizan tareas con las herramientas que ya usas</p>
           </article>
           <article class="card">
-            <h3>Lo que hacemos</h3>
-            <p>Con Brana, puedes delegar la complejidad técnica de punta a punta —arquitectura, desarrollo, integraciones, datos, IA, despliegue y soporte— mientras tu equipo se enfoca en lo que realmente mueve el negocio: clientes, operación, ventas y crecimiento.</p>
+            <h3 id="product-card-2-title">Lo que hacemos</h3>
+            <p id="product-card-2-text">Con Brana, puedes delegar la complejidad técnica de punta a punta —arquitectura, desarrollo, integraciones, datos, IA, despliegue y soporte— mientras tu equipo se enfoca en lo que realmente mueve el negocio: clientes, operación, ventas y crecimiento.</p>
           </article>
           <article class="card">
-            <h3>Los resultados</h3>
-            <p>Convierte la complejidad operativa en procesos estandarizados, automatizados y escalables, respaldados por tecnología que te devuelve control, trazabilidad y capacidad de ejecución para impulsar el crecimiento del negocio.</p>
+            <h3 id="product-card-3-title">Los resultados</h3>
+            <p id="product-card-3-text">Convierte la complejidad operativa en procesos estandarizados, automatizados y escalables, respaldados por tecnología que te devuelve control, trazabilidad y capacidad de ejecución para impulsar el crecimiento del negocio.</p>
           </article>
         </div>
       </section>
@@ -88,36 +92,36 @@
           <img src="solutions.png" alt="Datos en tiempo real" />
         </div>
         <div class="section__content">
-          <p class="eyebrow">Empresas</p>
-          <h2>El futuro de tu industria empieza aquí.</h2>
-          <p>
+          <p id="solutions-eyebrow" class="eyebrow">Empresas</p>
+          <h2 id="solutions-title">El futuro de tu industria empieza aquí.</h2>
+          <p id="solutions-lead">
             Convierte tus datos y el conocimiento operativo de tu organización en soluciones agenticas que ejecutan tareas de forma autónoma y mejoran continuamente a partir de la interacción y retroalimentación humana, elevando de manera sostenida la eficiencia y la calidad de los resultados.
           </p>
           <ul class="checklist">
-            <li>Automatización de flujos de trabajo</li>
-            <li>Desarrollo de nuevos productos digitales impulsados por IA</li>
-            <li>Consultoría y estrategía tecnológica</li>
+            <li id="solutions-item-1">Automatización de flujos de trabajo</li>
+            <li id="solutions-item-2">Desarrollo de nuevos productos digitales impulsados por IA</li>
+            <li id="solutions-item-3">Consultoría y estrategía tecnológica</li>
           </ul>
-          <button class="btn outline">Empezar ahora</button>
+          <button id="solutions-cta" class="btn outline">Empezar ahora</button>
         </div>
       </section>
 
       <section id="developers" class="section">
         <div class="section__header">
-          <p class="eyebrow">Gobiernos</p>
-          <h2>Transformación digital e inteligencia para gobiernos.</h2>
-          <p>
+          <p id="governments-eyebrow" class="eyebrow">Gobiernos</p>
+          <h2 id="governments-title">Transformación digital e inteligencia para gobiernos.</h2>
+          <p id="governments-lead">
             Nuestras soluciones funcionan para conectar el personal, los datos y los recursos del Gobierno al permitir que la información crítica llegue a los tomadores de decisiones adecuados<br />
             en el momento adecuado.
           </p>
         </div>
         <div class="grid">
           <article class="card code">
-            <h3>Eficiencia en la operación gubernamental impulsada por IA</h3>
+            <h3 id="governments-card-1-title">Eficiencia en la operación gubernamental impulsada por IA</h3>
             <img src="veloz.png" alt="Integración express" />
           </article>
           <article class="card">
-            <h3>Superioridad en territorio impulsada por IA</h3>
+            <h3 id="governments-card-2-title">Superioridad en territorio impulsada por IA</h3>
             <img src="futuro.png" alt="Documentación guiada" />
           </article>
         </div>
@@ -127,34 +131,34 @@
         <div class="network__stats">
           <div>
             <h3>60%</h3>
-            <p>Aumento de la productividad<br />de los empleados</p>
+            <p id="stat-1-label">Aumento de la productividad<br />de los empleados</p>
           </div>
           <div>
             <h3>90%</h3>
-            <p>Mejora en la precisión</p>
+            <p id="stat-2-label">Mejora en la precisión</p>
           </div>
           <div>
             <h3>70%</h3>
-            <p>Ahorro de costes</p>
+            <p id="stat-3-label">Ahorro de costes</p>
           </div>
         </div>
         <div class="network__viz">
           <canvas id="nodeNetwork" width="1200" height="520" aria-label="Red interactiva"></canvas>
           <div class="network__overlay">
-            <button class="icon-btn" aria-label="Pausar animación">Ⅱ</button>
-            <button class="icon-btn" aria-label="Reiniciar animación">⟳</button>
+            <button id="network-pause" class="icon-btn" aria-label="Pausar animación">Ⅱ</button>
+            <button id="network-reset" class="icon-btn" aria-label="Reiniciar animación">⟳</button>
           </div>
         </div>
       </section>
 
       <section id="pricing" class="cta">
         <div>
-          <h2>Bienvenido al futuro.</h2>
-          <p>El futuro de tu industria empieza aquí.</p>
+          <h2 id="bottom-cta-title">Bienvenido al futuro.</h2>
+          <p id="bottom-cta-lead">El futuro de tu industria empieza aquí.</p>
         </div>
         <div class="cta__actions">
-          <button class="btn solid">Empezar ahora</button>
-          <button class="btn ghost">Ver casos</button>
+          <button id="bottom-cta-primary" class="btn solid">Empezar ahora</button>
+          <button id="bottom-cta-secondary" class="btn ghost">Ver casos</button>
         </div>
       </section>
     </main>
@@ -162,13 +166,13 @@
     <footer class="footer">
       <div>
         <img src="logo.png" alt="Nexa" />
-        <p>Impulsado por IA para automatizar tu operación.</p>
+        <p id="footer-tagline">Impulsado por IA para automatizar tu operación.</p>
       </div>
       <div class="footer__links">
-        <a href="#product">Producto</a>
-        <a href="#solutions">Empresas</a>
-        <a href="#developers">Gobiernos</a>
-        <a href="#pricing">Recursos</a>
+        <a id="footer-product" href="#product">Producto</a>
+        <a id="footer-companies" href="#solutions">Empresas</a>
+        <a id="footer-governments" href="#developers">Gobiernos</a>
+        <a id="footer-resources" href="#pricing">Recursos</a>
       </div>
       <div class="footer__social">
         <a href="https://www.linkedin.com/company/branamx/" target="_blank" rel="noopener noreferrer">
@@ -303,6 +307,156 @@
       window.addEventListener("resize", resizeCanvas);
       resizeCanvas();
       requestAnimationFrame(draw);
+    </script>
+    <script>
+      const copy = {
+        es: {
+          title: "Brana · El futuro de tu industria empieza aquí",
+          description: "Brana, el futuro de tu industria empieza aquí.",
+          networkPauseAria: "Pausar animación",
+          networkResetAria: "Reiniciar animación",
+          strings: {
+            "nav-product": "Producto",
+            "nav-companies": "Empresas",
+            "nav-governments": "Gobiernos",
+            "nav-resources": "Recursos",
+            "nav-cta": "Empezar ahora",
+            "hero-eyebrow": "Impulsado por IA para automatizar tu operación",
+            "hero-title": "En Brana, ayudamos a crear tecnología que impulsa a empresas y gobiernos.",
+            "hero-lead": "Ayudamos a los clientes a modernizar la infraestructura con IA y crear nuevas oportunidades de negocio",
+            "hero-cta-primary": "Empezar ahora",
+            "hero-cta-secondary": "Ver casos",
+            "quote-text": "“Brana está reinventando el concepto de consultora en México: en 2026 acelera a sus clientes fusionando inteligencia artificial de vanguardia con el talento más brillante del mercado...\"",
+            "quote-link": "Leer más",
+            "product-eyebrow": "Producto",
+            "product-title": "Acelera tu transformación con agentes de IA confiables que aprenden el contexto de tu empresa<br />y mejoran resultados.",
+            "product-lead": "Soluciones agenticas para empresas y gobiernos",
+            "product-card-1-title": "Cómo lo hacemos",
+            "product-card-1-text": "Un equipo de ingenieros de IA trabaja de forma directa contigo para construir, validar, integrar y escalar agentes avanzados y confiables que automatizan tareas con las herramientas que ya usas",
+            "product-card-2-title": "Lo que hacemos",
+            "product-card-2-text": "Con Brana, puedes delegar la complejidad técnica de punta a punta -arquitectura, desarrollo, integraciones, datos, IA, despliegue y soporte- mientras tu equipo se enfoca en lo que realmente mueve el negocio: clientes, operación, ventas y crecimiento.",
+            "product-card-3-title": "Los resultados",
+            "product-card-3-text": "Convierte la complejidad operativa en procesos estandarizados, automatizados y escalables, respaldados por tecnología que te devuelve control, trazabilidad y capacidad de ejecución para impulsar el crecimiento del negocio.",
+            "solutions-eyebrow": "Empresas",
+            "solutions-title": "El futuro de tu industria empieza aquí.",
+            "solutions-lead": "Convierte tus datos y el conocimiento operativo de tu organización en soluciones agenticas que ejecutan tareas de forma autónoma y mejoran continuamente a partir de la interacción y retroalimentación humana, elevando de manera sostenida la eficiencia y la calidad de los resultados.",
+            "solutions-item-1": "Automatización de flujos de trabajo",
+            "solutions-item-2": "Desarrollo de nuevos productos digitales impulsados por IA",
+            "solutions-item-3": "Consultoría y estrategia tecnológica",
+            "solutions-cta": "Empezar ahora",
+            "governments-eyebrow": "Gobiernos",
+            "governments-title": "Transformación digital e inteligencia para gobiernos.",
+            "governments-lead": "Nuestras soluciones funcionan para conectar el personal, los datos y los recursos del Gobierno al permitir que la información crítica llegue a los tomadores de decisiones adecuados<br />en el momento adecuado.",
+            "governments-card-1-title": "Eficiencia en la operación gubernamental impulsada por IA",
+            "governments-card-2-title": "Superioridad en territorio impulsada por IA",
+            "stat-1-label": "Aumento de la productividad<br />de los empleados",
+            "stat-2-label": "Mejora en la precisión",
+            "stat-3-label": "Ahorro de costes",
+            "bottom-cta-title": "Bienvenido al futuro.",
+            "bottom-cta-lead": "El futuro de tu industria empieza aquí.",
+            "bottom-cta-primary": "Empezar ahora",
+            "bottom-cta-secondary": "Ver casos",
+            "footer-tagline": "Impulsado por IA para automatizar tu operación.",
+            "footer-product": "Producto",
+            "footer-companies": "Empresas",
+            "footer-governments": "Gobiernos",
+            "footer-resources": "Recursos"
+          }
+        },
+        en: {
+          title: "Brana · The future of your industry starts here",
+          description: "Brana, the future of your industry starts here.",
+          networkPauseAria: "Pause animation",
+          networkResetAria: "Restart animation",
+          strings: {
+            "nav-product": "Product",
+            "nav-companies": "Companies",
+            "nav-governments": "Governments",
+            "nav-resources": "Resources",
+            "nav-cta": "Get started",
+            "hero-eyebrow": "AI-powered to automate your operation",
+            "hero-title": "At Brana, we help build technology that drives companies and governments.",
+            "hero-lead": "We help clients modernize infrastructure with AI and create new business opportunities",
+            "hero-cta-primary": "Get started",
+            "hero-cta-secondary": "View cases",
+            "quote-text": "\"Brana is reinventing the consulting model in Mexico: in 2026, it accelerates clients by combining cutting-edge artificial intelligence with top market talent...\"",
+            "quote-link": "Read more",
+            "product-eyebrow": "Product",
+            "product-title": "Accelerate your transformation with reliable AI agents that learn your company's context<br />and improve outcomes.",
+            "product-lead": "Agentic solutions for companies and governments",
+            "product-card-1-title": "How we do it",
+            "product-card-1-text": "A team of AI engineers works directly with you to build, validate, integrate, and scale advanced, reliable agents that automate tasks with the tools you already use.",
+            "product-card-2-title": "What we do",
+            "product-card-2-text": "With Brana, you can delegate end-to-end technical complexity -architecture, development, integrations, data, AI, deployment, and support- while your team focuses on what truly drives the business: customers, operations, sales, and growth.",
+            "product-card-3-title": "Outcomes",
+            "product-card-3-text": "Turn operational complexity into standardized, automated, and scalable processes, backed by technology that returns control, traceability, and execution capacity to drive business growth.",
+            "solutions-eyebrow": "Companies",
+            "solutions-title": "The future of your industry starts here.",
+            "solutions-lead": "Turn your data and operational knowledge into agentic solutions that execute tasks autonomously and continuously improve through interaction and human feedback, steadily raising efficiency and result quality.",
+            "solutions-item-1": "Workflow automation",
+            "solutions-item-2": "Development of new AI-driven digital products",
+            "solutions-item-3": "Technology consulting and strategy",
+            "solutions-cta": "Get started",
+            "governments-eyebrow": "Governments",
+            "governments-title": "Digital transformation and intelligence for governments.",
+            "governments-lead": "Our solutions connect personnel, data, and government resources so that critical information reaches the right decision-makers<br />at the right time.",
+            "governments-card-1-title": "AI-powered efficiency in government operations",
+            "governments-card-2-title": "AI-driven field superiority",
+            "stat-1-label": "Employee productivity<br />increase",
+            "stat-2-label": "Accuracy improvement",
+            "stat-3-label": "Cost savings",
+            "bottom-cta-title": "Welcome to the future.",
+            "bottom-cta-lead": "The future of your industry starts here.",
+            "bottom-cta-primary": "Get started",
+            "bottom-cta-secondary": "View cases",
+            "footer-tagline": "AI-powered to automate your operation.",
+            "footer-product": "Product",
+            "footer-companies": "Companies",
+            "footer-governments": "Governments",
+            "footer-resources": "Resources"
+          }
+        }
+      };
+
+      function applyLanguage(lang) {
+        const selected = copy[lang] ? lang : "es";
+        const dict = copy[selected];
+        document.documentElement.lang = selected;
+        document.title = dict.title;
+        const metaDescription = document.getElementById("page-description");
+        if (metaDescription) metaDescription.setAttribute("content", dict.description);
+
+        Object.entries(dict.strings).forEach(([id, text]) => {
+          const node = document.getElementById(id);
+          if (!node) return;
+          if (text.includes("<br")) node.innerHTML = text;
+          else node.textContent = text;
+        });
+
+        const pauseBtn = document.getElementById("network-pause");
+        const resetBtn = document.getElementById("network-reset");
+        if (pauseBtn) pauseBtn.setAttribute("aria-label", dict.networkPauseAria);
+        if (resetBtn) resetBtn.setAttribute("aria-label", dict.networkResetAria);
+
+        document.querySelectorAll("[data-lang-btn]").forEach((btn) => {
+          btn.classList.toggle("is-active", btn.dataset.langBtn === selected);
+        });
+
+        localStorage.setItem("site_lang", selected);
+      }
+
+      function initialLanguage() {
+        const saved = localStorage.getItem("site_lang");
+        if (saved === "es" || saved === "en") return saved;
+        const browserLang = (navigator.language || "es").toLowerCase();
+        return browserLang.startsWith("en") ? "en" : "es";
+      }
+
+      document.querySelectorAll("[data-lang-btn]").forEach((btn) => {
+        btn.addEventListener("click", () => applyLanguage(btn.dataset.langBtn));
+      });
+
+      applyLanguage(initialLanguage());
     </script>
   </body>
 </html>
